@@ -2,39 +2,26 @@
 A beginner-friendly Django project for student registration, marks validation, grade calculation, and result processing using Function-Based Views.
 Features
 
-Student registration form with Name, Email, and Course details.
+->Student registration form with Name, Email, and Course details.
 
-Accepts marks for three subjects.
+->Accepts marks for three subjects.
 
-Validates form fields to eA nsure all details are entered.
+->Validates form fields to eA nsure all details are entered.
 
-Checks that subject marks are within the range of 0–100.
+->Checks that subject marks are within the range of 0–100.
 
-Calculates total marks and average marks.
+->Calculates total marks and average marks.
 
-Assigns grades based on the average score:
+->Assigns grades based on the average score:
 
-90 and above – A+
+90 and above – A+, 80–89 – A, 70–79 – B, 60–69 – C, Below 60 – Fail
 
-80–89 – A
-
-70–79 – B
-
-60–69 – C
-
-Below 60 – Fail
-Django Concepts Used
-
+Django Concepts Used:
 Function-Based Views (FBV)
-
 URL Routing
-
 GET and POST requests
-
 Form handling
-
 Input validation
-
 Conditional statements
 
 HTTP Response
